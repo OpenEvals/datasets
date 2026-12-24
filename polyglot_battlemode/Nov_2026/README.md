@@ -2,6 +2,9 @@
 
 *Community-led multilingual LLM evaluation, November 2026*
 
+The underlying comparison records are not included in this repository. For a
+proposed format and validator for future releases, see the [format guide](../FORMAT.md).
+
 Polyglot Battlemode invites people to compare two AI-generated responses to prompts in their languages and evaluate their quality. This first collection comprises **100 human A/B comparisons**, covering **200 model responses, 96 unique prompts, 10 languages, and 8 models**.
 
 ![Dataset overview: evaluations, responses, unique prompts, and sessions](./polyglot-overview-blue.png)
@@ -67,4 +70,3 @@ Win rates count wins among comparisons that selected A or B; *both good* and *bo
 ## Community contributors
 
 Thank you to **Claudia Flores-Saviaga, Rian Adam Rajagede, Şükrü Bezen, Suzana Ilic, and VK**, as well as everyone who contributed anonymously.
-

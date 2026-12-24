@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "comparisons": [
+    {
+      "id": "synthetic-001",
+      "prompt": "Translate 'good morning' into Spanish.",
+      "language": "English",
+      "preference": "a",
+      "responses": {
+        "a": {
+          "model": "example-model-a",
+          "text": "Buenos días.",
+          "ratings": {
+            "accuracy": "yes",
+            "usefulness": "yes",
+            "language_naturalness": "yes",
+            "script_accuracy": "yes"
+          }
+        },
+        "b": {
+          "model": "example-model-b",
+          "text": "Buenas noches.",
+          "ratings": {
+            "accuracy": "no",
+            "usefulness": "no",
+            "language_naturalness": "yes",
+            "script_accuracy": null
+          }
+        }
+      }
+    }
+  ]
+}
